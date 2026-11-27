@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ganesh Jagdale – Electronics &amp; Computer Science Portfolio</title>
+<meta name="description" content="Portfolio of Ganesh Sanjiv Jagdale, final-year Electronics & Computer Science student working on machine learning, computer vision, IoT and embedded systems.">
+<style>
+:root{
+  --bg:#f4f6f9; --surface:#ffffff; --ink:#14213a; --muted:#4b5a73; --line:#d5dce7;
+  --copper:#a8531c; --copper-soft:#f6e6da; --link:#9a4715;
+}
+@media (prefers-color-scheme:dark){
+  :root{ --bg:#0d1626; --surface:#142038; --ink:#e8edf6; --muted:#a3b0c6; --line:#2a3a58;
+    --copper:#e08a4f; --copper-soft:#2b2233; --link:#f0a56f; }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+a{color:var(--link);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--copper);outline-offset:3px;border-radius:4px}
+.wrap{max-width:860px;margin:0 auto;padding:0 24px}
+header.top{border-bottom:1px solid var(--line);background:var(--surface)}
+nav{display:flex;flex-wrap:wrap;gap:6px 22px;padding:14px 0;font-size:15px}
+nav a{color:var(--muted);text-decoration:none}
+nav a:hover{color:var(--ink);text-decoration:underline}
+
+.hero{display:grid;grid-template-columns:190px 1fr;gap:36px;align-items:center;padding:56px 0 44px}
+.hero img{width:190px;height:auto;aspect-ratio:325/450;object-fit:cover;border-radius:6px;
+  border:1px solid var(--line);display:block}
+h1{font-size:clamp(2.1rem,5.5vw,3.2rem);line-height:1.08;margin:0 0 10px;letter-spacing:-.02em}
+.headline{font-size:1.2rem;color:var(--muted);margin:0 0 20px;max-width:34ch}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:10px 18px;border-radius:6px;text-decoration:none;font-weight:600;font-size:16px;
+  border:2px solid var(--copper)}
+.btn.primary{background:var(--copper);color:#fff}
+.btn.primary:hover{filter:brightness(1.1)}
+.btn.ghost{color:var(--ink)}
+.btn.ghost:hover{background:var(--copper-soft)}
+@media (prefers-color-scheme:dark){.btn.primary{color:#101826}}
+
+section{padding:36px 0;border-top:1px solid var(--line)}
+h2{font-size:1.5rem;margin:0 0 18px;letter-spacing:-.01em}
+h3{font-size:1.1rem;margin:0 0 4px}
+p{margin:0 0 12px;max-width:68ch}
+.meta{color:var(--muted);font-size:.95rem;margin:0 0 8px}
+
+.project{border-left:4px solid var(--copper);background:var(--surface);padding:16px 20px;margin:0 0 16px;border-radius:0 6px 6px 0}
+.project p{margin:0 0 8px}
+.project p:last-child{margin:0}
+
+.entry{margin:0 0 24px}
+ul{margin:8px 0 0;padding-left:22px}
+li{margin:0 0 6px;max-width:68ch}
+
+dl.skills{display:grid;grid-template-columns:minmax(140px,200px) 1fr;gap:10px 24px;margin:0}
+dl.skills dt{font-weight:600}
+dl.skills dd{margin:0;color:var(--muted)}
+
+.contact-list{list-style:none;padding:0;margin:0}
+.contact-list li{margin:0 0 8px}
+footer{border-top:1px solid var(--line);padding:24px 0 40px;color:var(--muted);font-size:.95rem}
+
+@media (max-width:640px){
+  body{font-size:16px}
+  .hero{grid-template-columns:1fr;gap:24px;padding-top:32px}
+  .hero img{width:150px}
+  dl.skills{grid-template-columns:1fr;gap:2px}
+  dl.skills dd{margin-bottom:12px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <nav aria-label="Sections">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="hero">
+    <img src="me.jpeg" alt="Portrait of Ganesh Jagdale" width="190" height="263">
+    <div>
+      <h1>Ganesh Sanjiv Jagdale</h1>
+      <p class="headline">Final-year Electronics &amp; Computer Science student building with machine learning, computer vision and IoT.</p>
+      <div class="cta">
+        <a class="btn primary" href="Ganesh_resume.pdf" download>Download resume</a>
+        <a class="btn ghost" href="https://github.com/GANA26">View GitHub</a>
+        <a class="btn ghost" href="#contact">Get in touch</a>
+      </div>
+    </div>
+  </div>
+
+  <section id="about">
+    <h2>About</h2>
+    <p>I’m a final-year B.E. student in Electronics &amp; Computer Science at St. John College of Engineering &amp; Management, Palghar. I work across software and hardware: machine learning, computer vision, IoT and embedded systems.</p>
+    <p>I’m looking for a technical internship where I can apply these skills and learn from experienced engineers.</p>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <article class="project">
+      <h3>SecureDoc AI: Healthcare Document Privacy System</h3>
+      <p>Designed and pitched a full-stack privacy solution for healthcare documents, end to end.</p>
+      <p class="meta">The research paper is under mentor review.</p>
+    </article>
+    <article class="project">
+      <h3>DeepSight: Deepfake Detection System</h3>
+      <p>Built a multi-stage detection pipeline and presented its results as a client-facing confidence score and certificate.</p>
+    </article>
+    <article class="project">
+      <h3>IoT Soil Monitoring System (Mars Rover Project)</h3>
+      <p>Hands-on hardware and sensor deployment using Arduino/ESP platforms, sensors and actuators.</p>
+    </article>
+    <p>More work and source code on <a href="https://github.com/GANA26">GitHub</a>.</p>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <dl class="skills">
+      <dt>Programming</dt><dd>C/C++, Embedded C, Python, SQL, HTML/CSS/JS</dd>
+      <dt>Hardware and embedded</dt><dd>Arduino/ESP platforms, sensors, actuators</dd>
+      <dt>Image processing</dt><dd>OpenCV, frequency-domain processing (DFT, DCT)</dd>
+      <dt>Tools</dt><dd>Git/GitHub, Google Colab, Kaggle, Arduino IDE, MS Office/Google Workspace</dd>
+      <dt>Soft skills</dt><dd>Self-motivated, goal-driven, quick learner, strong written and spoken English, client communication</dd>
+    </dl>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+    <div class="entry">
+      <h3>IT Intern, LUPIN Ltd, Boisar</h3>
+      <p class="meta">June 2026</p>
+      <ul>
+<li>Built a bulk mail sender tool during my IT internship at LUPIN Ltd, Boisar, to send emails to multiple recipients automatically.</li>
+        <li>Gained exposure to standard operating procedures (SOPs) and regulatory guidelines while assisting senior professionals with data documentation and process verification.</li>
+        <li>Gained hands-on experience in VoIP device connection and configuration.</li>
+        <li>Learned the basics of networking systems and signal/data connectivity.</li>
+      </ul>
+    </div>
+    <div class="entry">
+      <h3>Intern, Static.Int Educare, Kandivali</h3>
+      <p class="meta">June – August 2022</p>
+      <ul>
+        <li>I completed an internship at Static.Int Educare, a startup that follows Agile development using the Scrum framework. I worked with Python, Android app development, Flutter, blockchain and GitHub, and finished all the assignments given to me. I built small projects such as an Internet Search app using Android intents and a Python digital clock, and learned how real software teams plan, build and test their work.y.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <div class="entry">
+      <h3>B.E. Electronics &amp; Computer Science</h3>
+      <p class="meta">St. John College of Engineering &amp; Management, Palghar · 2024–2027 (lateral entry)</p>
+      <p>Semester CGPA: Sem 3: 7.86, Sem 4: 8.42, Sem 5: 8.18, Sem 6: 8.24, Sem 7: 9.15</p>
+    </div>
+    <div class="entry">
+      <h3>Diploma in Computer Engineering</h3>
+      <p class="meta">Thakur Polytechnic, Kandivali, Mumbai · 2020–2023</p>
+      <p>Overall aggregate: 76%</p>
+    </div>
+  </section>
+
+  <section id="certifications">
+    <h2>Certifications and workshops</h2>
+    <ul>
+      <li>AI Skills: Foundations, Microsoft / EY (2026)</li>
+      <li>LLM for Young Developers: Foundational Course, Future Skills Prime (2026)</li>
+      <li>Entrepreneurship, NPTEL (2025)</li>
+      <li>Cybersecurity: Fundamentals, IBM SkillsBuild (2024)</li>
+      <li>Blockchain &amp; Generative AI Workshop, Institute of Futuristic Technologies</li>
+      <li>INFOSY: Digital Electronics, Digital Circuits</li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>I’m open to internship opportunities. The quickest way to reach me is email.</p>
+    <ul class="contact-list">
+      <li>Email: <a href="mailto:ganeshjagdale2659@gmail.com">ganeshjagdale2659@gmail.com</a></li>
+      <li>GitHub: <a href="https://github.com/GANA26">github.com/GANA26</a></li>
+      <li>Location: Boisar, Maharashtra, India</li>
+      
+    </ul>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Ganesh Sanjiv Jagdale</div>
+</footer>
+</body>
+</html>
